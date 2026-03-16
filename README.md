@@ -187,21 +187,6 @@ claw-orchestra/
 
 ---
 
-## 📚 参考文献
-
-本项目基于 AOrchestra 论文思想实现：
-
-- [AOrchestra: Automating Sub-Agent Creation for Agentic Orchestration](https://arxiv.org/abs/2602.03786)
-- [GitHub: FoundationAgents/AOrchestra](https://github.com/FoundationAgents/AOrchestra)
-
----
-
-## 🤝 贡献
-
-欢迎提交 Issue 和 Pull Request！
-
----
-
 ## 📄 License
 
 MIT License
