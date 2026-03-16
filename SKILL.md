@@ -1,6 +1,6 @@
 ---
-name: claw-orchestra
-description: "OpenClaw 原生多智能体编排器。基于 AOrchestra 思想，用四元组(I,C,T,M)动态创建子Agent，自动分解任务、智能调度模型、精选上下文。触发词：orchestra, orchestrator, 编排器, 编排, 协调器, 指挥官, 四元组, Agent编排, 多智能体编排, 自动分解任务, 智能调度, 并行调研, 用编排器, ClawOrchestra."
+name: openclaw-orchestra
+description: "OpenClaw native multi-agent orchestrator. Based on AOrchestra 4-tuple (I,C,T,M) abstraction. Dynamically creates sub-agents, parallel execution, smart routing, experience store, cost tracking. Trigger words: orchestra, orchestrator, 编排器, 编排, 协调器, 指挥官, 四元组, Agent编排, 多智能体编排, 自动分解任务, 智能调度, 并行调研, ClawOrchestra."
 ---
 
 # ClawOrchestra 🎼
