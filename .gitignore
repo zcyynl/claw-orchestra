@@ -34,7 +34,9 @@ env/
 
 # Output files
 output/
-*.json
+# Exclude data JSON files but keep package.json
+!package.json
+data/*.json
 
 # Logs
 *.log
